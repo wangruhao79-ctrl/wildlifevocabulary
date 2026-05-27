@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wildlife Vocabulary Review</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#d7f0ff,#f4ffe3);
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    background:linear-gradient(to right,#42a5f5,#66bb6a);
+    color:white;
+    padding:30px;
+    border-radius:25px;
+    margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.exercise{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.12);
+    border-left:10px solid #42a5f5;
+}
+
+.exercise:nth-child(even){
+    border-left:10px solid #66bb6a;
+}
+
+h2{
+    color:#1565c0;
+    margin-top:0;
+}
+
+.question{
+    background:#f8fbff;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.word-bank{
+    background:#fff8d6;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:20px;
+    border:2px dashed #ffca28;
+}
+
+input[type="text"], select{
+    padding:10px;
+    border-radius:10px;
+    border:2px solid #90caf9;
+    margin-top:10px;
+    width:260px;
+    font-size:15px;
+}
+
+button{
+    background:linear-gradient(to right,#42a5f5,#1e88e5);
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.answer-box{
+    margin-top:10px;
+}
+
+.correct{
+    color:green;
+    font-weight:bold;
+}
+
+.wrong{
+    color:red;
+    font-weight:bold;
+}
+
+.speaking{
+    background:linear-gradient(to right,#fff3cd,#ffe0b2);
+    border-left:10px solid orange;
+}
+
+.idea-box{
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    margin-top:12px;
+    border:2px solid #ffcc80;
+}
+
+.idea-box ul{
+    margin-top:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    background:#e3f2fd;
+    padding:12px;
+    font-size:18px;
+}
+
+td{
+    padding:12px;
+}
+
+tr:nth-child(even){
+    background:#f8fbff;
+}
+
+footer{
+    text-align:center;
+    margin-top:30px;
+    color:#666;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>🐾 Wildlife Vocabulary Review 🦜</h1>
+<p>Practice Vocabulary • Grammar • Discussion • Speaking</p>
+</header>
+
+<!-- EXERCISE 1 -->
+
+<div class="exercise">
+
+<h2>Exercise 1: Fill in the Blanks</h2>
+
+<div class="word-bank">
+<strong>Word Bank:</strong><br>
+nocturnal – solitary – forage – feathers – vegetarian
+</div>
+
+<div class="question">
+1. Owls are __________ animals because they are active at night.<br>
+<input type="text" id="e1q1">
+<div id="e1q1-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+2. Tigers are usually __________ animals.<br>
+<input type="text" id="e1q2">
+<div id="e1q2-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+3. Birds use their __________ to keep warm.<br>
+<input type="text" id="e1q3">
+<div id="e1q3-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+4. Pandas are mainly __________ animals.<br>
+<input type="text" id="e1q4">
+<div id="e1q4-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+5. Animals __________ for food in the forest.<br>
+<input type="text" id="e1q5">
+<div id="e1q5-result" class="answer-box"></div>
+</div>
+
+<button onclick="checkExercise1()">Check Answers</button>
+
+</div>
+
+<!-- EXERCISE 2 -->
+
+<div class="exercise">
+
+<h2>Exercise 2: Multiple Choice</h2>
+
+<div class="question">
+1. Animals hunted for food are called _________.<br><br>
+
+<input type="radio" name="e2q1" value="a"> a. predators<br>
+<input type="radio" name="e2q1" value="b"> b. prey<br>
+<input type="radio" name="e2q1" value="c"> c. settlers<br>
+
+<div id="e2q1-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+2. A bird’s mouth is called a _________.<br><br>
+
+<input type="radio" name="e2q2" value="a"> a. beak<br>
+<input type="radio" name="e2q2" value="b"> b. habitat<br>
+<input type="radio" name="e2q2" value="c"> c. species<br>
+
+<div id="e2q2-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+3. “Endangered” means _________.<br><br>
+
+<input type="radio" name="e2q3" value="a"> a. safe<br>
+<input type="radio" name="e2q3" value="b"> b. at risk of disappearing<br>
+<input type="radio" name="e2q3" value="c"> c. nocturnal<br>
+
+<div id="e2q3-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+4. A conservationist works to _________.<br><br>
+
+<input type="radio" name="e2q4" value="a"> a. protect nature<br>
+<input type="radio" name="e2q4" value="b"> b. hunt animals<br>
+<input type="radio" name="e2q4" value="c"> c. cut down forests<br>
+
+<div id="e2q4-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+5. “Predator-free” means _________.<br><br>
+
+<input type="radio" name="e2q5" value="a"> a. without dangerous hunting animals<br>
+<input type="radio" name="e2q5" value="b"> b. without forests<br>
+<input type="radio" name="e2q5" value="c"> c. without birds<br>
+
+<div id="e2q5-result" class="answer-box"></div>
+</div>
+
+<button onclick="checkExercise2()">Check Answers</button>
+
+</div>
+
+<!-- EXERCISE 3 -->
+
+<div class="exercise">
+
+<h2>Exercise 3: True or False</h2>
+
+<div class="question">
+1. Flightless birds can fly very high.<br><br>
+
+<select id="e3q1">
+<option value="">Choose</option>
+<option value="true">True</option>
+<option value="false">False</option>
+</select>
+
+<div id="e3q1-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+2. A habitat is the natural home of animals.<br><br>
+
+<select id="e3q2">
+<option value="">Choose</option>
+<option value="true">True</option>
+<option value="false">False</option>
+</select>
+
+<div id="e3q2-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+3. Vegetarian animals eat only meat.<br><br>
+
+<select id="e3q3">
+<option value="">Choose</option>
+<option value="true">True</option>
+<option value="false">False</option>
+</select>
+
+<div id="e3q3-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+4. Incubation means keeping eggs warm until they hatch.<br><br>
+
+<select id="e3q4">
+<option value="">Choose</option>
+<option value="true">True</option>
+<option value="false">False</option>
+</select>
+
+<div id="e3q4-result" class="answer-box"></div>
+</div>
+
+<div class="question">
+5. Stakeholders are people involved in a project or activity.<br><br>
+
+<select id="e3q5">
+<option value="">Choose</option>
+<option value="true">True</option>
+<option value="false">False</option>
+</select>
+
+<div id="e3q5-result" class="answer-box"></div>
+</div>
+
+<button onclick="checkExercise3()">Check Answers</button>
+
+</div>
+
+<!-- EXERCISE 4 -->
+
+<div class="exercise">
+
+<h2>Exercise 4: Matching</h2>
+
+<div class="word-bank">
+Match the words in Column A with the correct meanings in Column B.
+</div>
+
+<div class="question">
+
+<table>
+
+<tr>
+<th>Column A</th>
+<th>Column B</th>
+</tr>
+
+<tr>
+<td>1. habitat</td>
+<td>a. easily harmed</td>
+</tr>
+
+<tr>
+<td>2. prey</td>
+<td>b. a group of living things</td>
+</tr>
+
+<tr>
+<td>3. species</td>
+<td>c. animals hunted for food</td>
+</tr>
+
+<tr>
+<td>4. vulnerable</td>
+<td>d. protection of something</td>
+</tr>
+
+<tr>
+<td>5. preservation</td>
+<td>e. natural home of animals</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="question">
+
+<h3>Your Answers</h3>
+
+1 → <input type="text" id="m1">
+<div id="m1-result" class="answer-box"></div>
+
+<br>
+
+2 → <input type="text" id="m2">
+<div id="m2-result" class="answer-box"></div>
+
+<br>
+
+3 → <input type="text" id="m3">
+<div id="m3-result" class="answer-box"></div>
+
+<br>
+
+4 → <input type="text" id="m4">
+<div id="m4-result" class="answer-box"></div>
+
+<br>
+
+5 → <input type="text" id="m5">
+<div id="m5-result" class="answer-box"></div>
+
+<br><br>
+
+<button onclick="checkMatching()">Check Answers</button>
+
+</div>
+
+</div>
+
+<!-- EXERCISE 5 -->
+
+<div class="exercise speaking">
+
+<h2>🎤 Exercise 5: Speaking & Discussion</h2>
+
+<p>
+Work in pairs or groups. Discuss the questions below.
+</p>
+
+<div class="question">
+
+<h3>1. Why are some animals endangered?</h3>
+
+<div class="idea-box">
+
+<ul>
+<li>People destroy forests and habitats.</li>
+<li>Animals are hunted for food or fur.</li>
+<li>Pollution harms nature.</li>
+<li>Climate change affects wildlife.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<h3>2. Should governments spend money protecting animals?</h3>
+
+<div class="idea-box">
+
+<ul>
+<li>Wildlife is important for ecosystems.</li>
+<li>Protecting animals helps tourism.</li>
+<li>Future generations should see these animals.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<h3>3. What endangered animals are there in Vietnam?</h3>
+
+<div class="idea-box">
+
+<ul>
+<li>Saola</li>
+<li>Asian elephant</li>
+<li>Sea turtles</li>
+<li>Tigers</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<h3>4. How can students help protect wildlife?</h3>
+
+<div class="idea-box">
+
+<ul>
+<li>Learn about endangered animals.</li>
+<li>Plant trees.</li>
+<li>Join environmental clubs.</li>
+<li>Share information online.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<h3>5. Should zoos keep endangered animals?</h3>
+
+<div class="idea-box">
+
+<ul>
+<li>Zoos can protect rare animals.</li>
+<li>Animals receive medical care.</li>
+<li>People can learn about wildlife.</li>
+<li>Some animals may feel unhappy in cages.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<h3>6. Would you like to work as a conservationist?</h3>
+
+<div class="idea-box">
+
+<ul>
+<li>You can help protect wildlife.</li>
+<li>The job is meaningful.</li>
+<li>You may work outdoors.</li>
+<li>The work can be difficult or dangerous.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<h3>7. What animal would you like to protect most?</h3>
+
+<div class="idea-box">
+
+<ul>
+<li>Why do you like this animal?</li>
+<li>Where does it live?</li>
+<li>Why is it endangered?</li>
+<li>How can people protect it?</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<h3>⭐ Mini Speaking Task</h3>
+
+<p>
+Choose ONE endangered animal and talk about:
+</p>
+
+<ul>
+<li>Where it lives</li>
+<li>Why it is endangered</li>
+<li>How people can protect it</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+🌿 Save Wildlife • Protect Nature • Build a Better Future 🌏
+</footer>
+
+</div>
+
+<script>
+
+function checkBlank(id, answer, resultId){
+
+let value = document.getElementById(id).value.toLowerCase().trim();
+let result = document.getElementById(resultId);
+
+if(value === answer){
+
+result.innerHTML = "✔ Correct!";
+result.className = "answer-box correct";
+
+}else{
+
+result.innerHTML = "✘ Wrong. Correct answer: <b>" + answer + "</b>";
+result.className = "answer-box wrong";
+
+}
+
+}
+
+function checkExercise1(){
+
+checkBlank("e1q1","nocturnal","e1q1-result");
+checkBlank("e1q2","solitary","e1q2-result");
+checkBlank("e1q3","feathers","e1q3-result");
+checkBlank("e1q4","vegetarian","e1q4-result");
+checkBlank("e1q5","forage","e1q5-result");
+
+}
+
+function checkExercise2(){
+
+const answers = {
+e2q1:"b",
+e2q2:"a",
+e2q3:"b",
+e2q4:"a",
+e2q5:"a"
+};
+
+const texts = {
+e2q1:"b. prey",
+e2q2:"a. beak",
+e2q3:"b. at risk of disappearing",
+e2q4:"a. protect nature",
+e2q5:"a. without dangerous hunting animals"
+};
+
+for(let key in answers){
+
+let selected = document.querySelector(`input[name="${key}"]:checked`);
+let result = document.getElementById(key + "-result");
+
+if(selected && selected.value === answers[key]){
+
+result.innerHTML = "✔ Correct!";
+result.className = "answer-box correct";
+
+}else{
+
+result.innerHTML = "✘ Wrong. Correct answer: <b>" + texts[key] + "</b>";
+result.className = "answer-box wrong";
+
+}
+
+}
+
+}
+
+function checkExercise3(){
+
+const answers = {
+e3q1:"false",
+e3q2:"true",
+e3q3:"false",
+e3q4:"true",
+e3q5:"true"
+};
+
+for(let key in answers){
+
+let value = document.getElementById(key).value;
+let result = document.getElementById(key + "-result");
+
+if(value === answers[key]){
+
+result.innerHTML = "✔ Correct!";
+result.className = "answer-box correct";
+
+}else{
+
+result.innerHTML = "✘ Wrong. Correct answer: <b>" + answers[key] + "</b>";
+result.className = "answer-box wrong";
+
+}
+
+}
+
+}
+
+function checkMatch(id, answer, resultId){
+
+let value = document.getElementById(id).value.toLowerCase().trim();
+let result = document.getElementById(resultId);
+
+if(value === answer){
+
+result.innerHTML = "✔ Correct!";
+result.className = "answer-box correct";
+
+}else{
+
+result.innerHTML = "✘ Wrong. Correct answer: <b>" + answer + "</b>";
+result.className = "answer-box wrong";
+
+}
+
+}
+
+function checkMatching(){
+
+checkMatch("m1","e","m1-result");
+checkMatch("m2","c","m2-result");
+checkMatch("m3","b","m3-result");
+checkMatch("m4","a","m4-result");
+checkMatch("m5","d","m5-result");
+
+}
+
+</script>
+
+</body>
+</html>
